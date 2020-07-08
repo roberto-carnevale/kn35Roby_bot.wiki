@@ -11,7 +11,7 @@ In queste pagine troverete i dettagli tecnici di:
 
 [Funzioni](https://github.com/roberto-carnevale/kn35Roby_bot/wiki/Funzioni)
 
-[DB delle frasi]()
+[DB delle frasi](https://github.com/roberto-carnevale/kn35Roby_bot/wiki/Il-DB-delle-frasi)
 
 
 

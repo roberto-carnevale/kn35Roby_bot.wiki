@@ -9,7 +9,7 @@ In queste pagine troverete i dettagli tecnici di:
 
 [Classi](https://github.com/roberto-carnevale/kn35Roby_bot/wiki/Classi)
 
-[Funzioni]()
+[Funzioni](https://github.com/roberto-carnevale/kn35Roby_bot/wiki/Funzioni)
 
 [DB delle frasi]()
 

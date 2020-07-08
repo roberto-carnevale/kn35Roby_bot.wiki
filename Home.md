@@ -6,7 +6,7 @@ Questo repository raccoglie tutto il codice per far funzionare il bot "Fortune c
 L'ID del bot è **kn35Roby_bot** e se vi state domandando perchè... è la storpiatura ti [H-7-25](https://it.wikipedia.org/wiki/Uno_sceriffo_extraterrestre..._poco_extra_e_molto_terrestre).
 
 In queste pagine troverete i dettagli tecnici di:
-[Classi]()
+[Classi](https://github.com/roberto-carnevale/kn35Roby_bot/wiki/Classi)
 [Funzioni]()
 [DB delle frasi]()
 

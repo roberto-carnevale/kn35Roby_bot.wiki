@@ -10,5 +10,5 @@ La prima frase parte dalla riga 1.
 
 Se rispettate queste regole l'aggiunta di una nuova tab (vassoio, come chiamato dal bot) è immediato aggiungendo nella tab **setup** la riga appropriata
 
-<font style="color:red">Caveat</font>
+<p style="color:red">Caveat</p>
 Ad oggi gestisce al massimo 8 DB, al raggiunto del 9 DB va modificato il codice per estrarre 2 digit dalla casella **A1** del tab **setup**

@@ -13,5 +13,5 @@ In queste pagine troverete i dettagli tecnici di:
 
 [DB delle frasi](https://github.com/roberto-carnevale/kn35Roby_bot/wiki/Il-DB-delle-frasi)
 
-
+Inoltre trovate alcune [note tecniche](https://github.com/roberto-carnevale/kn35Roby_bot/wiki/Note-Tecniche-di-esecuzione) della implementazione che ho mutuato dall'eccellente lavoro di Nicola Malizia, che trovate [qua](https://medium.com/@unnikked/how-to-create-your-first-telegram-bot-9005c08a5aa5) 
 
